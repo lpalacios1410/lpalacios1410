@@ -13,21 +13,21 @@ Me interesa construir soluciones digitales mantenibles, escalables y centradas e
 
 ## 🚀 Proyectos destacados
 
-### 🛍️ OnlyGirlsCss — Plataforma E-commerce
+### 🛍️ OnlyGirlsCCS — Plataforma E-commerce
 
 Aplicación e-commerce desarrollada para una tienda real de Caracas, con el objetivo de digitalizar su proceso de ventas, anteriormente gestionado mediante WhatsApp.
 
 **Funcionalidades principales:**
 - Catálogo de productos con búsqueda y filtros por categoría.
-- Carrito de compras y lista de favoritos.
+- Cuentas de usuario, con carrito y favoritos sincronizados.
 - Gestión de estado global mediante Zustand.
-- Backend desarrollado con Express.
+- Migración del backend de Express a Supabase, con políticas de seguridad (RLS) en PostgreSQL.
 - Validación de datos mediante Zod.
-- Panel de administración protegido mediante autenticación con API Key.
-- Pruebas automatizadas E2E con Playwright.
+- Panel de administración con acceso por rol.
+- Integración continua con GitHub Actions y pruebas E2E con Playwright.
 - Optimización SEO y diseño responsive.
 
-**Tecnologías:** React · TypeScript · Tailwind CSS · Express · Zustand · Zod · Supabase · Playwright
+**Tecnologías:** React · TypeScript · Tailwind CSS · Zustand · Zod · Supabase · Playwright
 
 → [Repositorio](https://github.com/lpalacios1410/OnlyGirlsCss-Ecommerce)
 
@@ -47,7 +47,7 @@ Aplicación web que conecta propietarios de vehículos con mecánicos, facilitan
 - Checklist de tareas y seguimiento del progreso de cada servicio.
 - Arquitectura multirol: cliente, mecánico y administrador.
 - Seguridad de datos mediante Row Level Security (RLS) y políticas de acceso en PostgreSQL.
-- Actualizaciones de información en tiempo real.
+- PWA instalable.
 
 **Tecnologías:** Next.js · TypeScript · Tailwind CSS · Supabase · PostgreSQL
 
@@ -59,7 +59,7 @@ Aplicación web que conecta propietarios de vehículos con mecánicos, facilitan
 
 ### 🍣 Makoto Sushi — Plataforma web para restauración
 
-Propuesta web independiente presentada a una cadena de restauración con varias sedes en Venezuela, orientada a digitalizar su carta y facilitar la gestión de pedidos online.
+Propuesta web independiente, no oficial, para una cadena de restauración con varias sedes en Venezuela, orientada a digitalizar su carta y facilitar la gestión de pedidos online.
 
 **Funcionalidades principales:**
 - Carta digital con aproximadamente 100 platos organizados en 11 categorías.
@@ -120,7 +120,7 @@ Propuesta web independiente presentada a una cadena de restauración con varias 
 - OpenCode
 - Agentes de código
 - Ingeniería de prompts
-- Integración de LLMs
+- Creación de agentes, MCP y Skills
 - Fundamentos de RAG (en formación)
 
 ---
@@ -180,20 +180,21 @@ I enjoy building maintainable, scalable, and user-centered digital solutions tha
 
 ## 🚀 Featured Projects
 
-### 🛍️ OnlyGirlsCss — E-commerce Platform
+### 🛍️ OnlyGirlsCCS — E-commerce Platform
 
 An e-commerce application developed for a real store in Caracas to digitize its sales process, previously managed through WhatsApp.
 
 **Key features:**
 - Product catalog with search and category filters.
-- Shopping cart and favorites.
+- User accounts with synced cart and favorites.
 - Global state management with Zustand.
-- Express backend and Zod data validation.
-- API-key-protected administration panel.
-- Automated end-to-end testing with Playwright.
+- Backend migrated from Express to Supabase, with PostgreSQL Row Level Security (RLS).
+- Data validation with Zod.
+- Role-based administration panel.
+- Continuous integration with GitHub Actions and end-to-end testing with Playwright.
 - Responsive design and SEO optimization.
 
-**Technologies:** React · TypeScript · Tailwind CSS · Express · Zustand · Zod · Supabase · Playwright
+**Technologies:** React · TypeScript · Tailwind CSS · Zustand · Zod · Supabase · Playwright
 
 → [Repository](https://github.com/lpalacios1410/OnlyGirlsCss-Ecommerce)
 
@@ -213,7 +214,7 @@ A web application connecting vehicle owners with mechanics and simplifying vehic
 - Service checklists and progress tracking.
 - Multi-role architecture: customer, mechanic, and administrator.
 - Database security through PostgreSQL Row Level Security (RLS).
-- Real-time data updates.
+- Installable PWA.
 
 **Technologies:** Next.js · TypeScript · Tailwind CSS · Supabase · PostgreSQL
 
@@ -225,7 +226,7 @@ A web application connecting vehicle owners with mechanics and simplifying vehic
 
 ### 🍣 Makoto Sushi — Restaurant Web Platform
 
-An independent web proposal for a multi-location restaurant business in Venezuela, designed to digitize its menu and simplify online ordering.
+An independent, unofficial web proposal for a multi-location restaurant business in Venezuela, designed to digitize its menu and simplify online ordering.
 
 **Key features:**
 - Digital menu with approximately 100 dishes across 11 categories.
@@ -254,7 +255,7 @@ An independent web proposal for a multi-location restaurant business in Venezuel
 
 **Tools & Deployment:** Git, GitHub, Vercel, Cloudflare, Docker, pnpm, Postman.
 
-**AI-Assisted Development:** Claude Code, OpenCode, coding agents, prompt engineering, LLM integration, and RAG fundamentals (currently learning).
+**AI-Assisted Development:** Claude Code, OpenCode, coding agents, prompt engineering, building agents, MCP, Skills, and RAG fundamentals (currently learning).
 
 ---
 
